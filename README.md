@@ -7,9 +7,14 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Exploring+Artificial+Intelligence;Learning+Web+Development;Discovering+Embedded+Systems;Building+Ideas+into+Projects)](https://git.io/typing-svg)
 
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github)](https://github.com/zakimahdid9-beep)
-[![LinkedIn](https://www.linkedin.com/in/zaki-mahdid-1b36b9385?utm_source=share_via&utm_content=profile&utm_medium=member_android)
-[![Instagram](https://www.instagram.com/zaki.1.ai?fqnt=dXozNzYxY2FnczVz)
 
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zaki-mahdid-1b36b9385/)
+
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/zaki.1.ai/)
+
+</div>
 </div>
 
 ---
