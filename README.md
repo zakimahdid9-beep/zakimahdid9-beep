@@ -1,40 +1,35 @@
 <div align="center">
 
-# Hi, I'm Zaki Mahdid 👋
+# Hi, I'm Zaki Mahdid
 
 ### Electrical & Electronics Engineering Student
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Exploring+Artificial+Intelligence;Learning+Web+Development;Discovering+Embedded+Systems;Building+Ideas+into+Projects)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Artificial+Intelligence;Web+Development;Embedded+Systems;Scientific+Research)](https://git.io/typing-svg)
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github)](https://github.com/zakimahdid9-beep)
-
-<div align="center">
-
+[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zaki-mahdid-1b36b9385/)
-
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/zaki.1.ai/)
 
-</div>
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-- 🎓 Electrical & Electronics Engineering student at INELEC (IGEE).
-- 🤖 Interested in Artificial Intelligence and Machine Learning.
-- 🌐 Exploring Web Development.
-- ⚡ Interested in Embedded Systems and Robotics.
-- 🔬 Passionate about technology, innovation and scientific research.
-- 🚀 Always learning, experimenting and building new projects.
+- Electrical & Electronics Engineering student at INELEC (IGEE).
+- Interested in Artificial Intelligence and Machine Learning.
+- Exploring Web Development.
+- Interested in Embedded Systems and Robotics.
+- Passionate about technology, innovation and scientific research.
+- Always learning, experimenting and building new projects.
 
-## 🛠️ Technologies & Tools
+## Technologies & Tools
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,html,css,js,git,github,vscode,linux" />
 </p>
 
-## 📊 GitHub Statistics
+## GitHub Statistics
 
 <div align="center">
 
@@ -52,8 +47,8 @@
 
 <div align="center">
 
-### 💡 Learning Today. Building Tomorrow.
+### Learning Today. Building Tomorrow.
 
-Thanks for visiting my profile!
+Thanks for visiting my profile.
 
 </div>
